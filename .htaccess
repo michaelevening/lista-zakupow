@@ -1,0 +1,10 @@
+<FilesMatch "^(config\.php)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|js|css|webmanifest)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>

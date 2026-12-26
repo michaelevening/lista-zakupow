@@ -1,0 +1,6 @@
+# Dane instancji — nigdy nie commituj
+config.php
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/login_attempts.json
